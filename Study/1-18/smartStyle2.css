@@ -1,0 +1,48 @@
+/*ウィンドウ幅が最大767pxまでの場合に適用(タブレット用)*/
+@media screen and (max-width: 767px) {
+    .wrapper {
+        width: 300px;
+    }
+    .side {
+        width: 100px;
+    }
+    .content {
+        width: 200px;
+    }
+    .content-top-left {
+        width: 125px;
+    }
+    .content-top-right {
+        width: 75px;
+    }
+}
+
+@media screen and (max-width: 479px) {
+    .wrapper {
+        width: 150px;
+    }
+    .header {
+        height: 150px;
+    }
+    .side {
+        float: none;
+        width: 150px;
+    }
+    .content {
+        float: none;
+        width: 150px;
+    }
+    .content-top-left {
+        float: none;
+    }
+    .content-top-left-top {
+        width: 150px;
+    }
+    .content-top-left-bottom {
+        width: 150px;
+    }
+    .content-top-right {
+        float: none;
+        width: 150px;
+    }
+}
