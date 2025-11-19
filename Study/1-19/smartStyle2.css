@@ -1,0 +1,48 @@
+@media screen and (max-width: 479px) {
+    .wrapper {
+        width: 200px;
+    }
+    .content {
+        float: none;
+    }
+
+/** header **/
+    .header {
+        height: 200px;
+    }
+    .header-innner {
+        margin-right: 50px;
+        height: 160px;
+        width: 60px;
+    }
+    .header-innner-box {
+        float: none;
+    }
+    /** end of header **/
+
+    /** contents **/
+    /** left **/
+    .left {
+        float: none;
+        width: 200px;
+        height: 80px;
+    }
+    /** end of left **/
+
+    /** right **/
+    .right {
+        float: none;
+        position: absolute;
+        width: 200px;
+        height: 200px;
+    }
+    .right-inner-box-top {
+        margin-left: 30px;
+        margin-top: 20px;
+    }
+    .right-inner-box {
+        margin-left: 30px;
+    }
+    /** end of right **/
+    /** end of contents **/
+}
